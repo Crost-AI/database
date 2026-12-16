@@ -1,4 +1,4 @@
-FROM postgres:16@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a
+FROM postgres:19@sha256:ffa9a6909478743bc0d0ad74a0540bba05b2986730665aa4ad8b092ec0422553
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
